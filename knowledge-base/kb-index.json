@@ -1,0 +1,105 @@
+{
+  "title": "Hult Prize Indonesia Nationals Judge Q&A Knowledge Base",
+  "audience": "participant_team",
+  "language": "en",
+  "last_checked_date": "2026-05-09",
+  "answer_policy": {
+    "cite_facts": true,
+    "allow_inferences": true,
+    "mark_inferences": true,
+    "avoid_private_or_unverified_claims": true,
+    "default_uncertainty_phrase": "No public source reviewed here confirms that. Based on public background, prepare for..."
+  },
+  "documents": [
+    {
+      "path": "kb/retrieval-documents.json",
+      "type": "source_note",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/hult-core-context.md",
+      "type": "hult_context",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/mohamad-bijaksana-junerosano.md",
+      "type": "judge_profile",
+      "judge": "Mohamad Bijaksana Junerosano",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/mutiara-lusiana.md",
+      "type": "judge_profile",
+      "judge": "Mutiara Lusiana Purba",
+      "confidence": "likely"
+    },
+    {
+      "path": "kb/judge-dossiers/safitri-siswono.md",
+      "type": "judge_profile",
+      "judge": "Safitri Siswono",
+      "confidence": "likely"
+    },
+    {
+      "path": "kb/judge-dossiers/ben-wirawan.md",
+      "type": "judge_profile",
+      "judge": "Ben Wirawan",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/dwi-larso.md",
+      "type": "judge_profile",
+      "judge": "Dwi Larso",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/rudiantara.md",
+      "type": "judge_profile",
+      "judge": "Rudiantara",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/pandu-putra.md",
+      "type": "judge_profile",
+      "judge": "Pandu Putra",
+      "confidence": "likely"
+    },
+    {
+      "path": "kb/judge-dossiers/agung-wicaksono.md",
+      "type": "judge_profile",
+      "judge": "Agung Wicaksono",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/jehian.md",
+      "type": "judge_profile",
+      "judge": "Jehian Panangian Sijabat",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/judge-dossiers/fajrin-rasyid.md",
+      "type": "judge_profile",
+      "judge": "Muhamad Fajrin Rasyid",
+      "confidence": "confirmed"
+    },
+    {
+      "path": "kb/qa-seeds/participant-qa-seeds.md",
+      "type": "qa_seed",
+      "confidence": "inferred"
+    },
+    {
+      "path": "kb/citation-audit.md",
+      "type": "source_note",
+      "confidence": "confirmed"
+    }
+  ],
+  "sample_queries": [
+    "What is Hult Prize Nationals?",
+    "What do judges evaluate at Nationals?",
+    "What kind of questions might Mas Junerosano ask?",
+    "How should we prepare for Pak Rudiantara?",
+    "Which judge is best for healthtech feedback?",
+    "Will Bu Mutiara definitely ask about AI?",
+    "Can you give me a judge-by-judge prep checklist?",
+    "What should we emphasize in a 4-minute pitch?"
+  ]
+}

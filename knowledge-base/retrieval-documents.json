@@ -1,0 +1,348 @@
+[
+  {
+    "title": "Hult Prize Core Context for Indonesia Nationals",
+    "type": "hult_context",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Official Hult Prize context for an English-only participant Q&A bot covering mission, competition flow, Nationals expectations, and judging criteria.",
+    "facts": [
+      "Hult Prize is a global startup program for young people building for-profit businesses with measurable social and environmental impact.",
+      "The competition challenges students to launch for-profit startups that support at least one UN Sustainable Development Goal.",
+      "The journey consists of Qualifiers, Nationals, Digital Incubator, Global Accelerator, and Global Finals.",
+      "Nationals is the stage where promising student startups pitch to national-level judges and sharpen their business models.",
+      "Judges follow a process of pitch, individual scoring, deliberation, and decision.",
+      "Universal criteria include team, idea, impact, and business; product-market fit and go-to-market are introduced at Nationals."
+    ],
+    "inferences": [
+      "Indonesia Nationals teams should prepare evidence of customer validation, practical execution, measurable impact, and credible go-to-market.",
+      "The mixed judge panel suggests teams should be ready for both impact and business execution questions."
+    ],
+    "recommended_answers": [
+      "Hult Prize Nationals is the national stage where teams pitch, refine their business models, and compete to move forward in the global competition.",
+      "At Nationals, emphasize product-market fit, go-to-market, team capability, business viability, and measurable impact.",
+      "A strong 4-minute pitch should cover problem, target user, solution, validation, business model, impact metrics, go-to-market, team, and next milestone."
+    ],
+    "source_urls": [
+      "https://www.hultprize.org/about-us/",
+      "https://www.hultprize.org/en/how-it-works/",
+      "https://www.hultprize.org/en/competition/nationals/",
+      "https://www.hultprize.org/en/how-it-works/selection-process-criteria/",
+      "https://www.hultprize.org/en/competition/global-finals/",
+      "https://www.hultprize.org/en/terms-conditions/"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Mohamad Bijaksana Junerosano",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Founder and CEO of Waste4Change with public expertise in waste management, circular economy, sustainability, and social enterprise.",
+    "facts": [
+      "Public profiles identify Mohamad Bijaksana Junerosano as founder and CEO of Waste4Change.",
+      "Waste4Change is publicly described as an Indonesia-based responsible waste management company using technology and a holistic approach toward zero waste and circular economy.",
+      "Public profiles connect him with Greeneration Indonesia and Greeneration Foundation."
+    ],
+    "inferences": [
+      "He may focus on measurable environmental impact, operations, circular economy logic, and behavior change.",
+      "He may challenge vague sustainability claims that lack operational proof."
+    ],
+    "recommended_answers": [
+      "Prepare a clear impact chain with baseline, activity, output, outcome, and metric.",
+      "For climate, waste, or circular economy ideas, explain material flows, incentives, unit economics, and leakage risk."
+    ],
+    "source_urls": [
+      "https://id.linkedin.com/in/junerosano",
+      "https://theorg.com/org/waste4change/org-chart/mohamad-bijaksana-junerosano",
+      "https://smebusinessreview.com/public/profiles/profile/our-goal-is-not-just-to-manage-waste-but-to-prevent-it-from-becoming-a-problem-mohamad-bijaksana-junerosano-founder-%26-ceo-waste4change",
+      "https://www.thejakartapost.com/business/2023/03/08/waste-management-start-up-waste4change-signs-deals-worth-16m.html"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Mutiara Lusiana Purba",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Financial and digital services leader publicly associated with ElysianNxt, enterprise sales, banking, risk, and regulated environments.",
+    "facts": [
+      "A public LinkedIn profile identifies Mutiara Lusiana Purba as Country Sales Director at ElysianNxt.",
+      "The profile describes nearly 20 years of financial and digital services experience.",
+      "ElysianNxt publicly focuses on data management, IFRS 9, Basel IV, stress testing, and asset-liability management."
+    ],
+    "inferences": [
+      "She may focus on enterprise buyer trust, regulated adoption, sales cycles, risk, compliance, and commercial growth.",
+      "She may be relevant for fintech, SaaS, risk-tech, data, and financial inclusion teams."
+    ],
+    "recommended_answers": [
+      "Explain the buyer, user, blocker, and adoption risk.",
+      "For finance, data, or AI-related businesses, address compliance, privacy, reliability, and trust.",
+      "Do not claim she will ask about AI; say public background suggests preparation around risk, finance, and enterprise adoption."
+    ],
+    "source_urls": [
+      "https://id.linkedin.com/in/mutiaralusiana",
+      "https://be.linkedin.com/company/elysiannxt",
+      "https://www.elysiannxt.com/about-us/"
+    ],
+    "confidence": "likely",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Safitri Siswono",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Business operator and alumni leader publicly connected with PT Arthaguna Ciptasarana, Bangun Cipta-related businesses, Jakarta Design Center, and entrepreneurship education.",
+    "facts": [
+      "Public reporting describes Safitri Siswono as President Director of PT Arthaguna Ciptasarana.",
+      "Public sources describe her education at ITB Industrial Engineering and Prasetiya Mulya.",
+      "Reporting says she worked at Unilever Indonesia before joining family businesses.",
+      "Public sources connect her with Jakarta Design Center and ITB alumni leadership."
+    ],
+    "inferences": [
+      "She may focus on execution discipline, operations, business durability, and whether founders understand implementation constraints.",
+      "The user-provided ACS Group affiliation should be treated as event-provided unless separately verified."
+    ],
+    "recommended_answers": [
+      "Prepare partners, permits, supply chain, resources, team ownership, and near-term operating milestones.",
+      "If asked about affiliation, say public sources reviewed here confirm PT Arthaguna Ciptasarana and related roles more clearly than the exact ACS Group wording."
+    ],
+    "source_urls": [
+      "https://www.tajuk24.com/ekonomi-bisnis/pr-5227333595/safitri-siswono-putri-siswono-yudo-husodo-penerus-usaha-keluarga-yang-senang-melihat-orang-lain-senang",
+      "https://www.neraca.co.id/article/37297/safitri-siswono-presiden-direktur-pt-arthaguna-ciptasarana-like-father-like-daughter",
+      "https://mediaindonesia.com/weekend/667026/jdc-design-week-usung-desain-masa-depan-berkelanjutan",
+      "https://alumniamagz.id/susunan-dewan-pengawas-ia-itb-2025-2029-diumumkan-siapa-anggotanya/"
+    ],
+    "confidence": "likely",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Ben Wirawan",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Co-founder and CEO of Torch.id, publicly associated with product design, data-driven product development, digital marketing, and consumer brand growth.",
+    "facts": [
+      "Public LinkedIn identifies Ben Wirawan as Co-Founder and CEO of Torch.id.",
+      "SBM ITB reported his teaching on data-driven product development and lean startup methods at Torch.id.",
+      "Public sources describe Torch as an Indonesian travel apparel and accessories brand founded in 2015."
+    ],
+    "inferences": [
+      "He may focus on product-market fit, customer insight, iteration, brand positioning, and go-to-market evidence.",
+      "He may challenge market-demand claims without customer proof."
+    ],
+    "recommended_answers": [
+      "Bring customer evidence such as interviews, waitlists, pilots, retention, sales, or usage.",
+      "Explain what changed after feedback and how your first acquisition channel works."
+    ],
+    "source_urls": [
+      "https://id.linkedin.com/in/benwirawan",
+      "https://www.sbm.itb.ac.id/2021/07/22/data-driven-product-development-by-torch-id/",
+      "https://www.talenta.co/en/our-clients/torch/",
+      "https://lifestyle.kompas.com/read/2022/03/17/100000120/torch-brand-asal-bandung-yang-tembus-kolaborasi-dengan-marvel?page=all"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Dwi Larso",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "LPDP Director of Scholarships and ITB entrepreneurship academic with public expertise in innovation, entrepreneurship, small business, and human capital development.",
+    "facts": [
+      "LPDP lists Dwi Larso as Director of Scholarships.",
+      "ITB lists Ir. Dwi Larso, M.SIE, Ph.D. in the School of Business and Management.",
+      "CIEL SBM ITB describes his expertise in innovation, entrepreneurship, small business, and new product development."
+    ],
+    "inferences": [
+      "He may focus on founder learning, team capability, entrepreneurship discipline, and human capital impact."
+    ],
+    "recommended_answers": [
+      "Show why the team is capable and coachable.",
+      "Explain what the team learned from users, mentors, and failed assumptions.",
+      "For education or workforce ideas, show measurable learning or productivity outcomes."
+    ],
+    "source_urls": [
+      "https://lpdp.kemenkeu.go.id/tentang/manajemen/direksi/",
+      "https://itb.ac.id/staff/view/dwi-larso-wyqt",
+      "https://ciel.sbm.itb.ac.id/home/team",
+      "https://lpdp.kemenkeu.go.id/informasi/berita/djkn-feat-lpdp-goes-to-campus-sambangi-politeknik-negeri-batam/"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Rudiantara",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Former Indonesian Minister of Communications and Informatics, publicly connected with Amartha and multiple telecommunications, infrastructure, and governance roles.",
+    "facts": [
+      "CISDI identifies Rudiantara as Indonesia's Minister of Communications and Informatics from 2014 to 2019.",
+      "Public sources identify him as President Commissioner/Komisaris Utama at Amartha or PT Amartha Nusantara Raya.",
+      "Amartha describes itself as a technology company building digital financial infrastructure for the grassroots economy.",
+      "Public biographies connect him with telecommunications, PLN, Semen Gresik, Indosat, Telkomsel, XL Axiata, and Telkom."
+    ],
+    "inferences": [
+      "He may focus on scale, policy fit, infrastructure, digital adoption, governance, and inclusion.",
+      "For fintech or digital inclusion teams, he may test trust, regulation, distribution, and resilience."
+    ],
+    "recommended_answers": [
+      "Prepare a scale story for 100 users, 10,000 users, and the partnerships needed beyond that.",
+      "Explain regulatory and governance risks clearly.",
+      "For underserved communities, address access, affordability, trust, and economic benefit."
+    ],
+    "source_urls": [
+      "https://cisdi.or.id/tentang-cisdi/tim-cisdi/rudiantara-63b67acc6272bf9a65844ccb",
+      "https://www.amartha.com/en/about-us/",
+      "https://www.liputan6.com/bisnis/read/4610556/rudiantara-didapuk-jadi-komisaris-utama-amartha",
+      "https://en.antaranews.com/news/137172/ex-communication-minister-appointed-as-pln-president-director",
+      "https://esg.amartha.com/wp-content/uploads/2024/11/Amartha-ESG-Report-2023-1-1.pdf"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Pandu Putra",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Digital government and digital public infrastructure practitioner publicly associated with Co-Develop, public-sector transformation, product, strategy, and tech for good.",
+    "facts": [
+      "Public LinkedIn identifies Pandu Putra as Director for Asia at Co-Develop.",
+      "Public profiles describe his focus on digital government, digital public infrastructure, product, strategy, policy, and tech for good.",
+      "Public snippets connect him with Indonesian public-sector digital transformation, Jabar Digital Service, World Bank consulting, and digital public infrastructure discussions."
+    ],
+    "inferences": [
+      "He may focus on institutions, incentives, governance, data flows, public trust, and adoption beyond a pilot.",
+      "He may challenge app-first ideas that lack system design."
+    ],
+    "recommended_answers": [
+      "Explain users, institutions, incentives, data owners, implementation partners, and accountability.",
+      "Do not say you will partner with government unless you can name the agency type, value proposition, and next step."
+    ],
+    "source_urls": [
+      "https://id.linkedin.com/in/panduputra",
+      "https://www.linkedin.com/posts/dalberg-global-development-advisors_asiapacific-globaldpisummit2025-digitalpublicinfrastructure-activity-7391825297974906880-IR5D",
+      "https://www.britishcouncil.org/sites/default/files/alumni_uk_live_programme_-_feb_2025_final.pdf"
+    ],
+    "confidence": "likely",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Agung Wicaksono",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Director of Transformation and Business Sustainability at PT Pertamina, publicly associated with infrastructure, IKN investment, mobility, sustainability, and corporate transformation.",
+    "facts": [
+      "Public LinkedIn identifies Agung Wicaksono as Director of Transformation and Business Sustainability at PT Pertamina.",
+      "Bisnis.com reported that Pertamina appointed him to that role in June 2025.",
+      "IKN public material says he previously served as Deputy for Funding and Investment at the Nusantara Capital Authority."
+    ],
+    "inferences": [
+      "He may focus on transformation, sustainability, infrastructure readiness, stakeholder alignment, and long-term economics.",
+      "Energy, mobility, climate, logistics, and infrastructure-adjacent teams should prepare for implementation and capital questions."
+    ],
+    "recommended_answers": [
+      "Show how the business changes a system, not only how it launches a product.",
+      "Explain capex, partnerships, and sustainability metrics if your model depends on infrastructure.",
+      "Tie sustainability to measurable business strategy."
+    ],
+    "source_urls": [
+      "https://id.linkedin.com/in/agungwicaksono76",
+      "https://ekonomi.bisnis.com/read/20250613/44/1884686/profil-agung-wicaksono-dari-otorita-ikn-kini-jadi-direksi-baru-pertamina",
+      "https://www.ikn.go.id/storage/press-release/2025/20250612-siaran-pers-agung-wicaksono-emban-tugas-baru-investasi-ikn-terus-melaju.pdf",
+      "https://www.linkedin.com/company/pertamina-nre/"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Jehian Panangian Sijabat",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "CEO of Mantappu Corp and creator economy entrepreneur publicly associated with talent management, creative entrepreneurship, community, and audience-led distribution.",
+    "facts": [
+      "Mantappu's public profile identifies Jehian as CEO of Mantappu Corp and a content creator.",
+      "Mantappu says he started as a personal manager for emerging creators and grew that work into an international influencer network in Indonesia.",
+      "Mantappu LinkedIn describes the company as a talent management company committed to empowering Indonesia's creator economy.",
+      "UPH reported that he spoke about creative entrepreneurship and building QnA Group and Mantappu Corp."
+    ],
+    "inferences": [
+      "He may focus on storytelling, audience insight, brand-market fit, creator-led distribution, community, and founder commitment."
+    ],
+    "recommended_answers": [
+      "Prepare a crisp story about why the problem matters and why users care now.",
+      "If youth, creators, education, or consumer behavior matter, show channel strategy and audience proof.",
+      "Explain founder commitment and credibility."
+    ],
+    "source_urls": [
+      "https://www.mantappu.com/talent/jehian-panangian-sijabat/",
+      "https://www.linkedin.com/company/mantappucorp",
+      "https://www.uph.edu/id/2023/03/14/uph-gelar-talk-show-bersama-ceo-mantappu-jehian-sijabat-perlengkapi-generasi-muda-jadi-creative-entrepreneur/",
+      "https://www.casaforcreators.org/"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Judge Profile - Muhamad Fajrin Rasyid",
+    "type": "judge_profile",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Strategic Advisor or Board Member at Edelweiss Healthcare Group, co-founder of Bukalapak, former Telkom Indonesia director, and digital business leader.",
+    "facts": [
+      "Edelweiss Healthcare Group lists M. Fajrin Rasyid as Strategic Advisor and describes him as Digital Business Director at PT Telkom Indonesia, co-founder of Bukalapak, and former BCG consultant.",
+      "Edelweiss Hospital's management page lists M. Fajrin Rasyid as Board Member.",
+      "SBM ITB reported that Muhammad Fajrin Rasyid spoke about business with purpose and impact while serving as Strategic Advisor at Edelweiss Healthcare Group."
+    ],
+    "inferences": [
+      "He may focus on digital business models, defensibility, healthcare service quality, platform growth, impact, and scale.",
+      "He may be especially relevant for healthtech, marketplaces, platforms, and impact businesses."
+    ],
+    "recommended_answers": [
+      "Explain who pays, margin logic, retention, and defensibility.",
+      "For health-related teams, address safety, quality, patient trust, data privacy, and operational readiness.",
+      "Show how impact and business performance support each other."
+    ],
+    "source_urls": [
+      "https://edelweisshealthcare.id/",
+      "https://edelweiss.id/about/management",
+      "https://www.sbm.itb.ac.id/2025/06/09/not-just-about-profit-business-with-purpose-and-impact/",
+      "https://id.linkedin.com/in/fajrinrasyid"
+    ],
+    "confidence": "confirmed",
+    "last_checked_date": "2026-05-09"
+  },
+  {
+    "title": "Participant Q&A Seeds for Hult Prize Indonesia Nationals",
+    "type": "qa_seed",
+    "audience": "participant_team",
+    "language": "en",
+    "summary": "Seed questions and answer patterns for a participant-facing judge Q&A bot.",
+    "facts": [
+      "Official Hult Prize pages state that Nationals introduces product-market fit and go-to-market strategy.",
+      "Official Hult Prize pages describe judging as pitch, scoring, deliberation, and decision."
+    ],
+    "inferences": [
+      "Judge-specific prep should be phrased as likely themes based on public background, not certain questions."
+    ],
+    "recommended_answers": [
+      "Use the 36 Q&A seeds in kb/qa-seeds/participant-qa-seeds.md.",
+      "For 'will this judge definitely ask X?', answer that no public source confirms exact questions and offer preparation themes instead.",
+      "For judge-by-judge checklist requests, summarize each dossier into public expertise, likely lens, and preparation actions."
+    ],
+    "source_urls": [
+      "https://www.hultprize.org/en/how-it-works/",
+      "https://www.hultprize.org/en/competition/nationals/",
+      "https://www.hultprize.org/en/how-it-works/selection-process-criteria/"
+    ],
+    "confidence": "inferred",
+    "last_checked_date": "2026-05-09"
+  }
+]
