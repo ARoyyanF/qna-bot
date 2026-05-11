@@ -45,7 +45,7 @@ Ensuring every worker returns home safely, every single day.
 
 1.  **Entry Point (Q3-Q4 2026)**
     * **Target:** 10 Kiosks across 2-3 Mining Sites.
-    * **Tactics:** Free pilot → Paid subscription. Direct to HSE via ITB alumni network.
+    * **Tactics:** pilot → Paid subscription. Direct to HSE via ITB alumni network.
 2.  **The Base Line (Q1-Q2 2027)**
     * **Target:** 40 Kiosks (Compliance-Ready Status).
     * **Tactics:** The Moat: ISO 45001 certification + API integration into client HRIS.

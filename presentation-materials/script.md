@@ -32,7 +32,7 @@ Each VertEYE site can cost less than 1% of that number per year.
 
 1:38–1:56 | GO-TO-MARKET
 This April, we conducted our first field consultation on an active mine site.The HSE manager there told us he had filed 14 incident reports in the past two years with each one happening in the first two hours of a shift.
-Our go to market strategy includes three phases: First, we’ll conduct free pilots at 2–3 sites through ITB alumni networks. Then, we’ll expand to 40 kiosks, ISO 45001 certification, and API integration. Once we reach $15K in documented savings, we aim to reach around 150–750 kiosks.
+Our go to market strategy includes three phases: First, we’ll conduct pilots at 2–3 sites through ITB alumni networks. Then, we’ll expand to 40 kiosks, ISO 45001 certification, and API integration. Once we reach $15K in documented savings, we aim to reach around 150–750 kiosks.
 
 2:13–2:32 | BUSINESS MODEL
 VertEYE operates on a B2B SaaS and kiosk leasing model.

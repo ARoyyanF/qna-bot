@@ -64,6 +64,7 @@ Use this template for every question:
 
 ```markdown
 ### Judge: [Name or Hult Criteria Chair]
+
 Confidence: [confirmed|likely|inferred]
 Lens: [one short phrase]
 
@@ -103,7 +104,7 @@ Probe these areas during the session:
 - Worker privacy, biometric handling, edge processing, and auditability.
 - Buyer, user, blocker, and implementation workflow at mining sites.
 - ROI assumptions, incident-cost assumptions, and value-based pricing.
-- Go-to-market through free pilots, ITB alumni network, ISO 45001, HRIS or turnstile integration.
+- Go-to-market through pilots, ITB alumni network, ISO 45001, HRIS or turnstile integration.
 - Difference between proven performance, prototype capability, and projected scale.
 - SDG 3 and SDG 8 impact metrics beyond storytelling.
 
@@ -127,4 +128,3 @@ When file writing is available and the user asks for saved outputs, create:
 - `simulator-runs/<timestamp>/scorecard.md`
 
 Include generated audio paths if the Kokoro voice skill created MP3s.
-
